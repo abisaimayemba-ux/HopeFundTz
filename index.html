@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HopeFundTz | Tumaini kwa Kila Mtu</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f7f9fc;color:#172b45;line-height:1.6}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #0000000d}
+.logo{font-size:24px;font-weight:800;color:#087e70}
+.logo span{color:#f0a52b}
+nav a{margin-left:18px;text-decoration:none;color:#26384b;font-size:14px;font-weight:bold}
+.hero{padding:75px 8%;background:linear-gradient(125deg,#073b46,#087e70);color:white;text-align:center}
+.hero h1{font-size:42px;line-height:1.2;margin-bottom:20px}
+.hero p{max-width:650px;margin:0 auto 28px;color:#e4f5f1;font-size:17px}
+.btn{display:inline-block;padding:14px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin:6px}
+.primary{background:#f5ad36;color:#183345}
+.secondary{border:1px solid white;color:white}
+section{padding:60px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:29px;color:#087e70}
+.heading p{color:#667789;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:27px;border-radius:13px;box-shadow:0 5px 22px #102b4210}
+.card .emoji{font-size:34px}
+.card h3{margin:12px 0;color:#087e70}
+.card p{color:#657587;font-size:15px}
+.about{background:#eaf5f2}
+.about-content{max-width:800px;margin:auto;text-align:center}
+.about-content p{margin-top:15px;color:#526578}
+.steps{counter-reset:step}
+.step{background:white;padding:22px;border-radius:10px;border-left:4px solid #087e70}
+.step h3{color:#087e70;margin-bottom:8px}
+.cta{background:#073b46;color:white;text-align:center}
+.cta h2{font-size:30px;margin-bottom:12px}
+.cta p{color:#d9e9e7;margin-bottom:20px}
+footer{background:#102b38;color:#d6e4e5;text-align:center;padding:25px 10px;font-size:13px}
+footer strong{color:#f5ad36}
+@media(max-width:650px){
+header{padding:15px 5%;flex-wrap:wrap}
+.logo{font-size:21px}
+nav{width:100%;margin-top:12px}
+nav a{margin:0 12px 0 0;font-size:12px}
+.hero{padding:60px 6%}
+.hero h1{font-size:32px}
+section{padding:45px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">HopeFund<span>Tz</span></div>
+<nav>
+<a href="#nyumbani">Nyumbani</a>
+<a href="#kuhusu">Kuhusu</a>
+<a href="#huduma">Huduma</a>
+</nav>
+</header>
+
+<div class="hero" id="nyumbani">
+<h1>Tunasaidiana.<br>Tunajenga Tumaini.</h1>
+<p>HopeFundTz ni jukwaa linalounganisha watu wenye mahitaji ya msaada wa kulipa madeni ya hospitali na ada za shule na wafadhili wenye moyo wa kusaidia.</p>
+<a href="#maombi" class="btn primary">Omba Msaada</a>
+<a href="#ufadhili" class="btn secondary">Kuwa Mfadhili</a>
+</div>
+
+<section id="kuhusu">
+<div class="about-content">
+<div class="heading">
+<h2>Kuhusu HopeFundTz</h2>
+<p>Tumaini jipya kwa wenye uhitaji.</p>
+</div>
+<p>Tunaamini hakuna mtu anayepaswa kupoteza matumaini kwa sababu ya kushindwa kulipa gharama za matibabu au ada za shule. Kupitia HopeFundTz, tunaunganisha wenye uhitaji na watu wenye uwezo wa kusaidia.</p>
+<p>Maombi yanapitiwa na kuthibitishwa kabla ya kuwasilishwa kwa wafadhili. Malipo yanalenga kufanyika moja kwa moja kwa hospitali au shule husika.</p>
+</div>
+</section>
+
+<section id="huduma">
+<div class="heading">
+<h2>Tunasaidia Katika Nini?</h2>
+<p>Maeneo mawili muhimu tunayoyapa kipaumbele.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">🏥</div>
+<h3>Madeni ya Hospitali</h3>
+<p>Kusaidia wagonjwa na familia zinazokabiliwa na changamoto za kulipa gharama za matibabu.</p>
+</div>
+<div class="card">
+<div class="emoji">🎓</div>
+<h3>Ada za Shule</h3>
+<p>Kusaidia wanafunzi wenye changamoto za kifedha ili waendelee na safari yao ya elimu.</p>
+</div>
+<div class="card">
+<div class="emoji">🤝</div>
+<h3>Ufadhili wa Pamoja</h3>
+<p>Wafadhili wanaweza kulipa deni lote au kuchangia sehemu ya deni kulingana na uwezo wao.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="maombi">
+<div class="heading">
+<h2>Unahitaji Msaada?</h2>
+<p>Hatua za kuwasilisha ombi lako.</p>
+</div>
+<div class="cards">
+<div class="step"><h3>01. Sajili Akaunti</h3><p>Fungua akaunti yako kwenye HopeFundTz.</p></div>
+<div class="step"><h3>02. Wasilisha Ombi</h3><p>Eleza deni lako na ambatanisha nyaraka za uthibitisho.</p></div>
+<div class="step"><h3>03. Uhakiki</h3><p>Timu yetu itapitia taarifa zako kabla ya ombi kuidhinishwa.</p></div>
+</div>
+</section>
+
+<section id="ufadhili">
+<div class="heading">
+<h2>Una Uwezo wa Kusaidia?</h2>
+<p>Kila mchango unaweza kubadilisha maisha ya mtu.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">❤️</div>
+<h3>Toa Msaada</h3>
+<p>Jiunge na wafadhili wanaosaidia watu wenye mahitaji halisi.</p>
+</div>
+<div class="card">
+<div class="emoji">🌍</div>
+<h3>Badilisha Maisha</h3>
+<p>Ushirikiano wako unaweza kurejesha matumaini kwa familia na wanafunzi.</p>
+</div>
+</div>
+</section>
+
+<div class="cta">
+<section>
+<h2>Pamoja Tunaweza Zaidi!</h2>
+<p>HopeFundTz — Kila Mtu Anastahili Tumaini.</p>
+<a href="#nyumbani" class="btn primary">Karibu HopeFundTz</a>
+</section>
+</div>
+
+<footer>
+<p><strong>HopeFundTz</strong> © 2026. Haki zote zimehifadhiwa.</p>
+<p>Tunajenga jamii yenye upendo, mshikamano na matumaini.</p>
+</footer>
+
+</body>
+</html>
